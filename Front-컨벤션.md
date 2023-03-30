@@ -1,5 +1,5 @@
 
-# 프로젝트 구성 안내
+## 프로젝트 구성 안내
 
 - Flutter version 3.3.1
 - Dart version 2.18.0
@@ -8,7 +8,7 @@
 
 `flutter doctor -v` 로 현재 사용중인 프로젝트의 개발환경 확인이 가능합니다.
 
-## 프로젝트 Clone
+### 프로젝트 Clone
 
 [https://github.com/beside04/frontend](https://github.com/beside04/frontend)
 
@@ -16,7 +16,7 @@
 
 `flutter pub get`로 플러그인들을 사용할 수 있게 프로젝트로 가져와서 사용 하시면 됩니다.
 
-## 빌드 방법
+### 빌드 방법
 
 ### apk 추출
 
