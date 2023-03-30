@@ -7,9 +7,7 @@
  </ul>
 </details>
 
-<summary> Front </summary>
- <ul>
+## Front
   <li>
    <a href="https://github.com/simABallCat/sim_a_ball_cat/wiki/Front-%EC%BB%A8%EB%B2%A4%EC%85%98"> Front 컨벤션 </a>
   </li>
- </ul>
